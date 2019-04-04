@@ -1,1 +1,43 @@
 This is a first step for creating an editor for Quest 6.
+
+# The Side Pane
+
+The pane on the right shows a hierarchy of items and rooms, so you can see what item is in what room. Click on an item or room to see its details on the right. Click on the triangles to expand or collapse a node. The state will be saved with your game, by the way.
+
+Use the edit menu to create a new room or item. An item will be added to the currently selected item or room, a room will be added to the end of the list (but you can change where anything is at any time, so do not worry if you get it wrong).
+
+You can also delete the current object or duplicate it.
+
+# The _Main_ Pane
+
+The main pane shows details for the currently selected object. The information is split between different tabs, and what is show will depend on the object.
+
+# Home
+
+The _Home_ tab shows general information.
+
+The name is a unique identifier for this object. It can only contain letters, numbers and underscores; you will not be able to type in anything else. If there is already an object with the same name, the editor will warn you with a yellow strip across the top.
+
+The location is obviously where the object is; select from a list of current objects. It will not like you select the current object as its own location!
+
+### Editor controls
+
+There are two controls for the editor; this allows you to modify the list on the left to make it easier to find things if you are writing a big game. You can tag a room as a zone, to have the border in white. A zone is a room that contains other rooms; so one zone could be the cave system, another zone the castle and another the forest. There is (perhaps) no effect on your game, but it makes it easier to work on the castle if the other two zones are collapsed.
+
+You can also change the colour of objects in the side pane too, perhaps to highlight those that need work.
+
+### Templates
+
+The other controls on this tab set the templates, and are only visible for item.
+
+Certain templates are considered mutually exclusive, so are lumped together. Either an item in the player _OR_ an NPC _OR_ is something that can be picked up _OR_ is none of them.
+
+# _Texts_ tab
+
+The first box is the "examine" tab for items or "desc" for rooms.
+
+The second box is for comments. These will be stored as JavaScript comments in the file, so have no effect on the gam, but can be useful for making TODO notes or whatever.
+
+# _Exits_ tab
+
+A work in progress...
