@@ -201,3 +201,15 @@ The render method in `App` uses the `bind` method on its functions so `this` ref
     </div>);
   }
 ```
+
+# Notes
+
+I often seem to see this error:
+```
+Uncaught TypeError: Function.prototype.bind.apply(...) is not a constructor
+```
+It does not give a line number or any useful information on what is wrong. For my own benefit as much as anything, this is a list of things to look at.
+
+A component is called with a property that is undefined. For example, in the following, if `handleChange` is undefined (and should be `props.handleChange):
+```
+<ScriptOrStringComp input={props.input} value={value} handleChange={handleChange}/>
