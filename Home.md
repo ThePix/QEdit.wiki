@@ -2,7 +2,7 @@ This is a first step for creating an editor for Quest 6.
 
 # The Side Pane
 
-The pane on the right shows a hierarchy of items and rooms, so you can see what item is in what room. Click on an item or room to see its details on the right. Click on the triangles to expand or collapse a node. The state will be saved with your game, by the way.
+The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Click on an item or room to see its details on the right. Click on the triangles to expand or collapse a node. The state will be saved with your game, by the way.
 
 Use the edit menu to create a new room or item. An item will be added to the currently selected item or room, a room will be added to the end of the list (but you can change where anything is at any time, so do not worry if you get it wrong).
 
@@ -18,7 +18,7 @@ The _Home_ tab shows general information.
 
 The name is a unique identifier for this object. It can only contain letters, numbers and underscores; you will not be able to type in anything else. If there is already an object with the same name, the editor will warn you with a yellow strip across the top.
 
-The location is obviously where the object is; select from a list of current objects. It will not like you select the current object as its own location!
+The location is obviously where the object is; select from a list of current objects. It will not let you select the current object as its own location!
 
 ### Editor controls
 
@@ -36,8 +36,10 @@ Certain templates are considered mutually exclusive, so are lumped together. Eit
 
 The first box is the "examine" tab for items or "desc" for rooms.
 
-The second box is for comments. These will be stored as JavaScript comments in the file, so have no effect on the gam, but can be useful for making TODO notes or whatever.
+The second box is for comments. These will be stored as JavaScript comments in the file, so have no effect on the game, but can be useful for making TODO notes or whatever.
 
 # _Exits_ tab
 
-A work in progress...
+This is where you create a link from the current room to another room. At the top, you will see all the directions. If the directin is in grey, they  is mno exit that way. Click a direction to select it; it will become bright yellow.
+
+In the lower section you can work on a specific exit. If there is no exit, you can create one. If there is you can set the destination or delete the exit. Note that you can choose whether the list of exits has all objects or just rooms. If you set an exit tro go to an item, then change the options to show only rooms, you might find problems when you look at this exit.
