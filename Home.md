@@ -1,16 +1,22 @@
 This is a first step for creating an editor for Quest 6.
 
+The Quest framework considers room and items to be the same - the only difference is their properties. The editor, however, differentiates the two, and something is either an item or a room. The situation where you want something to be both is very rare, and I feel it is easier for users to keep the two distinct.
+
+Nevertheless, there is still quite a bit of overlap, and where I talk about "objects", I mean both items and rooms.
+
 # The Side Pane
 
-The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Click on an item or room to see its details on the right. Click on the triangles to expand or collapse a node. The state will be saved with your game, by the way.
+The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Click on an object to see its details on the right. You will see it is highlighted in yellow.
 
-Use the edit menu to create a new room or item. An item will be added to the currently selected item or room, a room will be added to the end of the list (but you can change where anything is at any time, so do not worry if you get it wrong).
+If an object contains other objects (such as a a room or container with items inside, or the player or an NPC holding some items), there will be a small triangle left of the name. Click on the triangles to expand or collapse the list of objects inside this one. This will be saved with your game, by the way.
+
+Use the edit menu to create a new room or item. An item will be added to the currently selected object, a room will be added to the end of the list.
 
 You can also delete the current object or duplicate it.
 
 # The Main Pane
 
-The main pane shows details for the currently selected object. The information is split between different tabs, and what is show will depend on the object.
+The main pane shows details for the currently selected object. The information is split between different tabs, and what is shown will depend on the object.
 
 # Home
 
@@ -46,3 +52,8 @@ In the lower section you can work on a specific exit. If there is no exit, you c
 
 Note that you can choose whether the list of exits has all objects or just rooms via the _Options_ menu. If you set an exit to go to an item, then change the options to show only rooms, you might find problems when you look at this exit.
 
+Exits can have four types, depending on what you want them to do. The default has no options; just a destination. The "Message script" option allows you to add a message that fires when the player (on NPC) uses the exit. It is called "Message script" because it is most useful to describe the character using the exit.
+
+The "Custom script" option is the most flexible; it fires if the character tries to use the exit. You can set it to decide whether the character can go through, send her to a random destination, anything you want.
+
+The "Standard door script" is a built in script for handling exits with door objects. Link to the door and give it a name.
