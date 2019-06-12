@@ -202,6 +202,15 @@ The render method in `App` uses the `bind` method on its functions so `this` ref
   }
 ```
 
+
+# Blockly
+
+Blockly is a way to graphically represent JavaScript code, allowing the user to build a script kind of like building Lego. I am only just starting to look at this, and it looks like a great way forward, if I can incorporate it.
+
+Blockly stores data in XML, making me wonder if I should do likewise. This would mean going back to something more like Quest 5. The editor would produce a JavaScript file for the game, but that would effectively be read only.
+
+This would make it easier to translate a Quest 5 game in Quest 6...
+
 # Notes
 
 I often seem to see this error:
