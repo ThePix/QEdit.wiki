@@ -2,7 +2,7 @@ This is a guide for game authors wanting to use the editor. The editor is still 
 
 # The Side Pane
 
-The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Click on an object to see its details on the right. You will see it is highlighted in yellow.
+The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Rooms are indicated by a box around the name items have no border. Click on an object to see its details on the right. You will see it is highlighted in yellow.
 
 If an object contains other objects (such as a a room or container with items inside, or the player or an NPC holding some items), there will be a small triangle left of the name. Click on the triangles to expand or collapse the list of objects inside this one. This will be saved with your game, by the way.
 
