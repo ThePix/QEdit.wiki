@@ -23,7 +23,7 @@ Code is stored in dictionaries, with a "lang" attribute to note the language and
 Various attributes are used internally to handle templates (which are used and the values sent to them). Two are strings, handling mutually exclusive states:
 ```
 jsMobilityType = Takeable/Player/NPC/Topic/Immobile
-jsContainerType = Surface/Container/Openable/No
+jsContainerType = Surface/Container/Openable/Vessel/No
 ```
 Most are Boolean.
 ```
