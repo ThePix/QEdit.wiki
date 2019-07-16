@@ -35,8 +35,16 @@ jsIsFurniture
 jsIsSwitchable
 jsIsComponent
 ```
+There are a number of attributes that are used only by the editor to determine how an item is displayed in the hierarchy n the left:
+```
+jsExpanded
+jsIsZone
+jsColour
+```
+
 There is also a `jsComments` attribute for each object.
 
+THese should all be saved in the Quest 6 XML file, but not the JavaScript file.
 
 ### JavaScript file
 
