@@ -19,12 +19,21 @@ npm install -g electron-forge
 electron-forge init my-project --template=react
 ```
 
-Presumably React can be installed without the template, but otherwise just delete everything in the src directory, and replace it with these files. You can then start the app like this:
+However, given it already exists, what you need to do is clone this respository first, then, in its top directory:
+
+```
+npm install -g electron-forge
+npm install
+```
+
+It might make more sense to do them the other way around, but this works.
+
+You can then start the app like this:
 
 ```
 electron-forge start
 ```
-
+Or just type "go" for the Windows batch file - if on Windows.
 
 
 
