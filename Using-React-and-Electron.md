@@ -209,7 +209,7 @@ The render method in `App` uses the `bind` method on its functions so `this` ref
 ```
 
 
-# Notes
+# Note 1
 
 I often seem to see this error:
 ```
@@ -220,3 +220,23 @@ It does not give a line number or any useful information on what is wrong. For m
 A component is called with a property that is undefined. For example, in the following, if `handleChange` is undefined (and should be `props.handleChange):
 ```
 <ScriptOrStringComp input={props.input} value={value} handleChange={handleChange}/>
+```
+
+# Note 2
+
+NPM reports several vulnerabilities. I have investigated (as of 18/Jul/19), and they seem of no or limited concern. It is reporting one critical issue. This seems to be because another package is requiring the said package, but not specifying a high enough version of it. For example, lodash is version 4.17.14, but we get warnings because zip-stream only demands version 2.4.2.
+
+package|minimum version|actual version
+---|---|---
+lodash|>=4.17.12|4.17.14
+js-yaml|>=3.13.1|3.13.1
+minimatch|>=3.0.2|3.0.4
+hoek|> 4.2.0 < 5.0.0 \|\| >= 5.0.3|6.1.3
+mime|>= 1.4.1 < 2.0.0 \|\| >= 2.0.3|2.4.4
+semver|>=4.3.2|6.2.0
+uglify-js|>=2.6.0|3.6.0
+clean-css|>=4.1.11|4.2.1
+
+The current version of a package can be found with `npm show [package] version`.
+
+
