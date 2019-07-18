@@ -19,13 +19,14 @@ npm install -g electron-forge
 electron-forge init my-project --template=react
 ```
 
-However, given it already exists, what you need to do is clone this respository first, then, in its top directory:
+However, given it already exists, what you need to do is clone this repository first, then, in its top directory:
 
 ```
 npm install
+npm audit fix
 ```
 
-You can then start the app like this:
+The second line may not be necessary, but will get some of the packages up to a safe version. You can then start the app like this:
 
 ```
 electron-forge start
@@ -209,7 +210,7 @@ The render method in `App` uses the `bind` method on its functions so `this` ref
 ```
 
 
-# Note 1
+### Note 1
 
 I often seem to see this error:
 ```
@@ -222,7 +223,7 @@ A component is called with a property that is undefined. For example, in the fol
 <ScriptOrStringComp input={props.input} value={value} handleChange={handleChange}/>
 ```
 
-# Note 2
+### Note 2
 
 NPM reports several vulnerabilities. I have investigated (as of 18/Jul/19), and they seem of no or limited concern. It is reporting one critical issue. This seems to be because another package is requiring the said package, but not specifying a high enough version of it. For example, lodash is version 4.17.14, but we get warnings because zip-stream only demands version 2.4.2.
 
