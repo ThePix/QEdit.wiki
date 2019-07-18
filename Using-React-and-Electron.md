@@ -22,11 +22,8 @@ electron-forge init my-project --template=react
 However, given it already exists, what you need to do is clone this respository first, then, in its top directory:
 
 ```
-npm install -g electron-forge
 npm install
 ```
-
-It might make more sense to do them the other way around, but this works.
 
 You can then start the app like this:
 
