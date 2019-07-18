@@ -225,7 +225,9 @@ A component is called with a property that is undefined. For example, in the fol
 
 ### Note 2
 
-NPM reports several vulnerabilities. I have investigated (as of 18/Jul/19), and they seem of no or limited concern. It is reporting one critical issue. This seems to be because another package is requiring the said package, but not specifying a high enough version of it. For example, lodash is version 4.17.14, but we get warnings because zip-stream only demands version 2.4.2.
+NPM reports several vulnerabilities. I have investigated (as of 18/Jul/19), and they seem of no or limited concern. Github is happy that there are no no alerts.
+
+It is reporting one critical issue. This seems to be because another package is requiring the said package, but not specifying a high enough version of it. For example, lodash is version 4.17.14, but we get warnings because zip-stream only demands version 2.4.2.
 
 package|minimum version|actual version
 ---|---|---
@@ -238,6 +240,9 @@ semver|>=4.3.2|6.2.0
 uglify-js|>=2.6.0|3.6.0
 clean-css|>=4.1.11|4.2.1
 
-The current version of a package can be found with `npm show [package] version`.
+The current version of a package can be found with `npm show [package] version`. You can update to the most recent versions with:
 
-
+```
+npm install npm-check -g
+npm-check -u
+```
