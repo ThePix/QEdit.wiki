@@ -31,7 +31,7 @@ The second line may not be necessary, but will get some of the packages up to a 
 ```
 electron-forge start
 ```
-Or just type "go" for the Windows batch file - if on Windows.
+Or just type "go" for the Windows batch file - if on Windows. You may also need to do `npm update` if you see errors (I would have guessed the version you install would be fully up-to-day, but apparently not).
 
 
 
