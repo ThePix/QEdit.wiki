@@ -1,5 +1,19 @@
 This is a guide for game authors wanting to use the editor. The editor is still at a very early stage, so this is likely to change!
 
+# The Menu Bar
+
+The menu bar is a work in progress... From the _File_ menu, you can save your game in XML format (so it can be edited later) or JavaScript (to be played).
+
+From the _Edit_ menu has the standard options, and it is dubious if any actually work yet... If they do, it is be default in Electron-React. The last five options _do_ work, and allow you to create a room, item or stub, or to delete or duplicate the current object.
+
+The _View_ menu has several default options. Note that _Reload_ and _Force Reload_ will reset the editor, and you will lose any unsaved changes. These will be disabled in the full release but are vital during development.
+
+From the _Options_ menu, you can choose to see all objects or just rooms when setting the destination of an exit.
+
+The _Search_ facility does not work yet.
+
+_Help_ will bring you here.
+
 # The Side Pane
 
 The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Rooms are indicated by a box around the name items have no border. Click on an object to see its details on the right. You will see it is highlighted in yellow.
