@@ -11,6 +11,8 @@ JSON is a data format, just as XML is, but is structured very much like JavaScri
 - You cannot have a comma after the last entry in a list or dictionary
 - You cannot include code
 
+I suggest always validating your JSON [here](https://jsonlint.com/), as it will be far more helpful when looking for an error.
+
 ### In QEdit
 
 QEdit will expect a list containing dictionaries. Each dictionary should define one tab or one control on an existing tab. For new tabs, it should contain these values:
