@@ -24,19 +24,40 @@ QEdit will expect a list containing dictionaries. Each dictionary should define 
 
 The tabControls list should contain one dictionary per control to appear on the tab. The dictionaries should contain:
 
-- displayIf: Optional; if present the control will only be displayed if this is true (use "o" to stand in for the object).
-- type: The type of control, one of: int, text, stringlist, title, textarea, flag, objects, select
-- name: The name of the attribute on the object.
-- options: Optional. For the select control, the list of options in the list.
-- default: A default value.
-- display: The label for the control.
-- tooltip: This will appear when the user hovers over the control, and should display any helpful text.
+attribute|type|optional|comment
+---|---|---|---
+name|string|n|The name of the attribute on the object that this will set.
+type|string|n|The type of control (text field, checkbox, etc.).
+default|any|n|A default value for the attribute.
+display|string|n|How the attribute control is named for users.
+tooltip|string|y|Text that appears if the user hovers over the control, giving information about what it is.
+displayIf|string|y|The control will only display if this string evaluates to true for this object; use "o" as a stand-in for the object.
+options|string array|y|The options available for a select control.
 
 For a new control on an existing tab:
 
 - action: Set to "extend".
 - tabName: Name of the tab.
 - ... all the values for a control above.
+
+
+### Control types
+
+The type can be:
+
+- select: A dropdown list, using the options attribute to populate it.
+- objects: A dropdown list, using the objects in the game to populate it. 
+- flag: A checkbox.
+- todolist: Used only for conversion notes; the only interaction is to delete the whole list.
+- textarea: A large area for long text.
+- title: A title (no interaction, just displayed).
+- scriptstring: User can choose to set this to either a long string (like textarea) or a script.
+- stringlist: A list of strings.
+- text: A short string - like a name.
+- int: A number
+
+
+### Example
 
 Here is an example that adds the _Wearables_ tab, and also adds a checkbox to the _Home_ tab.
 ```
