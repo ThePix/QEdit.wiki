@@ -26,6 +26,7 @@ The tabControls list should contain one dictionary per control to appear on the 
 
 - displayIf: Optional; if present the control will only be displayed if this is true (use "o" to stand in for the object).
 - type: The type of control, one of: int, text, stringlist, title, textarea, flag, objects, select
+- name: The name of the attribute on the object.
 - options: Optional. For the select control, the list of options in the list.
 - default: A default value.
 - display: The label for the control.
