@@ -1,4 +1,4 @@
-[Home](https://github.com/ThePix/QEdit/wiki)
+[Home](index)
 
 
 **For Authors**
