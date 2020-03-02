@@ -53,7 +53,9 @@ The type can be:
 - title: A title (no interaction, just displayed).
 - scriptstring: User can choose to set this to either a long string (like textarea) or a script.
 - stringlist: A list of strings.
-- text: A short string - like a name.
+- text/string: A short string - like a name.
+- longtext/longstring: A longer string (but still one line).
+- readonly: A string the author cannot change.
 - int: A number
 
 
