@@ -1,18 +1,31 @@
-This is a guide for game authors wanting to use the editor. The editor is still at a very early stage, so this is likely to change!
+So you want to create a text adventure in Quest 6...
+
+The editor is currently under construction, so to be frank, you are better off not. However, it is in a state when you can play around and get an idea of what it will be like - and perhaps give me some feedback too.
+
+The app opens up to look briadly like Quest 5, with a menu bar across the top, a hierarchy of objects down the left and the main area for the current object in the centre, with different featuyres accessed via tabs, so we will look at those features in turn.
+
+Note that I am using "room" to refer to a place a player can go to, "item" to mean an object that can be manipulated in some way, and "object" to refer to both. In Quest 6 everything in the game world is either a "room" or an "item". 
+
 
 # The Menu Bar
 
-The menu bar is a work in progress... From the _File_ menu, you can save your game in XML format (so it can be edited later) or JavaScript (to be played).
+From the _File_ menu, you can open up a game. You can open either a Quest 5 game (.aslx) or a Quest 6 game (.asl6). Importing from Quest 5 is not entirely without issues, but each object that has a possible issue will have a note added warning you about those issues. As more progress is made, fewer issues should be encountered.
+
+You can also save your game. Note that if you imported a Quest 5 game, it will save as a Quest 6 game with .asl6 extension (and if there is already a file with that name, saving will fail).
+
+The can also export your game (this does not work properly yet!). This will produce a number of files, data.js, setting.js and styles.css, and together with the standard files will produce your working game. You can then open the game.html file to play your game (the editor has no player itself; play through your web browser).
 
 The _Edit_ menu has the standard options, and it is dubious if any actually work yet... If they do, it is be default in Electron-React.
 
-The _View_ menu has several default options. Note that _Reload_ and _Force Reload_ will reset the editor, and you will **lose any unsaved changes**. These will be disabled in the full release but are vital during development.
+The _View_ menu has several default options. Note that _Reload_ and _Force Reload_ will reset the editor, and you will **lose any unsaved changes**. These will be disabled in the full release but are vital during development. 
+
+Bu default the text is pretty small in the heirarchy just because there can be so much there you want to see, however yiu can zoom in from this menu, and make everything bigger.
 
 The _Objects_ menu allows you to create and delete objects. You will find you can create a room, or an item or a [stub](Stubs). Rooms are created at the top level (that is, not contained by anything); items and stubs will be created inside the currently selected object.
 
 You can also duplicate or delete an existing item (whatever object is currently selected).
 
-From the _Options_ menu, you can choose to see all objects or just rooms when setting the destination of an exit.
+From the _Options_ menu, you can choose to see all objects or just rooms when setting the destination of an exit. Other options for the editor may be available later (options for your game are set in the Settings object).
 
 The _Search_ facility does not work yet.
 
@@ -38,9 +51,7 @@ The _Meta-Data_ tab is for the title, author, etc.
 
 The _Game_ tab allows you to make changes that affect game play. Introductory text (i.e., text presented to the player when the game starts to introduce it) can be added on the _Start-up_ tab.
 
-The _Main pane_ and _Side Pane_ tabs allows you to customise the main and side panes (of the player, not the editor!), whilst _Style: Main_ and _Style: Side_ have styling options for them.
-
-The _Date/Time_ tab lets you customise how date and time is displayed (should that be relevant!).
+The _Main pane_ and _Side Pane_ tabs allows you to customise the main and side panes (of the player, not the editor!).
 
 ### Home tab
 
