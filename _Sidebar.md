@@ -1,4 +1,4 @@
-[Home](index)
+[Home](home)
 
 
 **For Authors**
