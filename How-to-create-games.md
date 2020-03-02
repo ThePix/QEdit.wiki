@@ -4,31 +4,45 @@ This is a guide for game authors wanting to use the editor. The editor is still 
 
 The menu bar is a work in progress... From the _File_ menu, you can save your game in XML format (so it can be edited later) or JavaScript (to be played).
 
-From the _Edit_ menu has the standard options, and it is dubious if any actually work yet... If they do, it is be default in Electron-React. The last five options _do_ work, and allow you to create a room, item or stub, or to delete or duplicate the current object.
+The _Edit_ menu has the standard options, and it is dubious if any actually work yet... If they do, it is be default in Electron-React.
 
-The _View_ menu has several default options. Note that _Reload_ and _Force Reload_ will reset the editor, and you will lose any unsaved changes. These will be disabled in the full release but are vital during development.
+The _View_ menu has several default options. Note that _Reload_ and _Force Reload_ will reset the editor, and you will **lose any unsaved changes**. These will be disabled in the full release but are vital during development.
+
+The _Objects_ menu allows you to create and delete objects. You will find you can create a room, or an item or a [stub](Stubs). Rooms are created at the top level (that is, not contained by anything); items and stubs will be created inside the currently selected object.
+
+You can also duplicate or delete an existing item (whatever object is currently selected).
 
 From the _Options_ menu, you can choose to see all objects or just rooms when setting the destination of an exit.
 
 The _Search_ facility does not work yet.
 
-_Help_ will bring you here.
+_Help_ will bring you to this Wiki.
+
 
 # The Side Pane
 
-The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Rooms are indicated by a box around the name items have no border. Click on an object to see its details on the right. You will see it is highlighted in yellow.
+The pane on the left shows a hierarchy of items and rooms, so you can see what item is in what room. Rooms are indicated by a box around the name, items have no border, stubs have dotted borders. Click on an object to see its details on the right. The currently selected object is highlighted in yellow.
 
 If an object contains other objects (such as a a room or container with items inside, or the player or an NPC holding some items), there will be a small triangle left of the name. Click on the triangles to expand or collapse the list of objects inside this one. This will be saved with your game, by the way.
 
-Use the _Edit_ menu to create a new room or item. An item will be added to the currently selected object, while a room will be added to the end of the list.
-
-You can also delete the current object or duplicate it from the _Edit_ menu.
 
 # The Main Pane
 
 The main pane shows details for the currently selected object. The information is split between different tabs, and what is shown will depend on the object.
 
-# Home
+### The Settings Object
+
+The "Settings" object is special; it will not be an object in your game, it is used to hold the settings for your game (it is very much like the "game" object in Quest 5). It also has its own unique set of tabs, which we will quickly look at.
+
+The _Meta-Data_ tab is for the title, author, etc.
+
+The _Game_ tab allows you to make changes that affect game play. Introductory text (i.e., text presented to the player when the game starts to introduce it) can be added on the _Start-up_ tab.
+
+The _Main pane_ and _Side Pane_ tabs allows you to customise the main and side panes (of the player, not the editor!), whilst _Style: Main_ and _Style: Side_ have styling options for them.
+
+The _Date/Time_ tab lets you customise how date and time is displayed (should that be relevant!).
+
+### Home tab
 
 The _Home_ tab shows general information.
 
