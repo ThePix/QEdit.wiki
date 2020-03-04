@@ -246,3 +246,13 @@ The current version of a package can be found with `npm show [package] version`.
 npm install npm-check -g
 npm-check -u
 ```
+
+
+### Testing
+
+I am using Jest for unit testing, as this apparently is the usual framework to use with React. To be able to use DOMParser, I did `npm install jest-environment-jsdom-fourteen`, and added this to package.json.
+```
+  "jest": {
+    "testEnvironment": "jest-environment-jsdom-fourteen"
+  },
+```
