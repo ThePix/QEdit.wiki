@@ -9,17 +9,17 @@ Note that I am using "room" to refer to a place a player can go to, "item" to me
 
 # The Menu Bar
 
-From the _File_ menu, you can open up a game. You can open either a Quest 5 game (.aslx) or a Quest 6 game (.asl6). Importing from Quest 5 is not entirely without issues, but each object that has a possible issue will have a note added warning you about those issues. As more progress is made, fewer issues should be encountered.
+From the _File_ menu, you can do all the usual things - create a new game, open an existing game or save your game. You can open either a Quest 5 game (.aslx) or a Quest 6 game (.asl6). Importing from Quest 5 is not entirely without issues, but each object that has a possible issue will have a note added warning you about those issues. As more progress is made, fewer issues should be encountered.
 
-You can also save your game. Note that if you imported a Quest 5 game, it will save as a Quest 6 game with .asl6 extension (and if there is already a file with that name, saving will fail).
+If you imported a Quest 5 game, it will save as a Quest 6 game with .asl6 extension (and if there is already a file with that name, saving will fail).
 
-The can also export your game (this does not work properly yet!). This will produce a number of files, data.js, setting.js and styles.css, and together with the standard files will produce your working game. You can then open the game.html file to play your game (the editor has no player itself; play through your web browser).
+The can also export your game. This will produce a number of files, data.js, setting.js and styles.css, and together with the standard files will produce your working game. You can then open the game.html file to play your game (the editor has no player itself; play through your web browser). This is not entirely finished; it needs further files added to complete the package.
 
 The _Edit_ menu has the standard options, and it is dubious if any actually work yet... If they do, it is be default in Electron-React.
 
 The _View_ menu has several default options. Note that _Reload_ and _Force Reload_ will reset the editor, and you will **lose any unsaved changes**. These will be disabled in the full release but are vital during development. 
 
-Bu default the text is pretty small in the heirarchy just because there can be so much there you want to see, however yiu can zoom in from this menu, and make everything bigger.
+Bu default the text is pretty small in the hierarchy just because there can be so much there you want to see, however yiu can zoom in from this menu, and make everything bigger.
 
 The _Objects_ menu allows you to create and delete objects. You will find you can create a room, or an item or a [stub](Stubs). Rooms are created at the top level (that is, not contained by anything); items and stubs will be created inside the currently selected object.
 
