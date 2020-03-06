@@ -5,6 +5,9 @@
 
 [How to create games](How-to-create-games)
 
+[Menu Bar](The-Menu-Bar)
+
+[Settings](Settings)
 
 **Advanced Topics**
 
