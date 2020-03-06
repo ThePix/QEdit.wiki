@@ -11,8 +11,6 @@
 
 **Advanced Topics**
 
-[Settings](Settings)
-
 [Stubs](Stubs)
 
 [Design decisions](Design-decisions)
