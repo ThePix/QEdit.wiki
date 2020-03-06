@@ -27,7 +27,7 @@ You can also duplicate or delete an existing item (whatever object is currently 
 
 From the _Options_ menu, you can choose to see all objects or just rooms when setting the destination of an exit. Other options for the editor may be available later (options for your game are set in the Settings object).
 
-The _Search_ facility does not work yet.
+The _Search_ facility allows you to search for an object by its name. You can search backwards too.
 
 _Help_ will bring you to this Wiki.
 
