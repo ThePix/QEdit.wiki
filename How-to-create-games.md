@@ -25,4 +25,24 @@ We also need a description. Go to the _Text_, and type a description in the uppe
 
 Perhaps we should add a kitchen. Go to _Object - Add location_ (or [ctrl]-L) to create a new location. Give it a name and a description.
 
-[Sorry, that is all so far!]
+[Need to sort out exits]
+
+# New Items
+
+We will create a rolling pin and put it on a table in the kitchen.
+
+Select the kitchen, then go to _Object - Add item_ (or [ctrl]-I). When creating an object it gets placed in the currently selected location or item. Name this item "table" and give it a description. Items have a lot of options, and these depend on the templates we apply to them. This item is already set to be immobile (i.e., the player cannot pick it up), which we want, but we also want it to be a surface, so select that from the container drop-down. You will see a new tab appears where options for containers can be set, but there are none we are interested in here.
+
+With the table selected, go to _Object - Add item_ (or [ctrl]-I). This will assign the new item to the table, which Quest will understand to mean thatthe item is on the table, as the table is a surface. Give it a name and a description.
+
+# Saving, Exporting and Playing
+
+It is a good idea to save your progress frequently.
+
+The editor saves in a format that cannot be played (similar to the format Quest 5 used in fact). To be able to play the game, you need to export it to JavaScript. Behind the scenes, this is a complicated process that creates some folders, copies a bunch of standard files, then creates four files specific to your game, but you will probably never have to worry about any of that.
+
+To run your game, go into the export folder. This will have the same name as your game file (but without the .asl6 extension). Inside it you should see a file called page.html. Double click that, and you game should appear.
+
+You will want to play your game innumerable times while you create your game. Once you have opened it up in a browser, the easiest way is, after _Export to JavaScript_, reloading or refreshing the page.
+
+It is often useful to press F12 in your browser to see the console, as error messages may appear there.
