@@ -5,7 +5,7 @@ The editor is currently under construction, so be prepared for it to change. It 
 Note that I am using "location" to refer to a place a player can go to, "item" to mean an object that can be manipulated in some way, and "object" to refer to both. In Quest 6 everything in the game world is an object; either a "room" or an "item". 
 
 
-* New Game
+# New Game
 
 The app opens up to look broadly like Quest 5, with a menu bar across the top, a hierarchy of objects down the left and the main area for the current object in the centre, with different features accessed via tabs.
 
@@ -21,7 +21,7 @@ _You will find you can only use letters, numbers and underscores for name. I sug
 
 We also need a description. Go to the _Text_, and type a description in the upper box.
 
-* New Location
+# New Location
 
 Perhaps we should add a kitchen. Go to _Object - Add location_ (or [ctrl]-L) to create a new location. Give it a name and a description.
 
