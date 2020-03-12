@@ -5,6 +5,8 @@
 
 [How to create games](How-to-create-games)
 
+[Introduction](Introduction-To-The-Editor)
+
 [Menu Bar](The-Menu-Bar)
 
 [Settings](Settings)
