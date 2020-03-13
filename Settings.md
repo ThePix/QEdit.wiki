@@ -7,8 +7,19 @@ The "Settings" object is special; it will not be an object in your game, it is u
 
 The _Meta-Data_ tab is for the title, author, etc.
 
+There is also a tickbox to show advanced options.
 
-# Game
+# Editor
+
+Only visible if "Advanced options" is selected.
+
+The first tickbox determines whether the exits tab lists all objects, or only locations. Generally an exit will only go to a location, so this is the default.
+
+Usually you will want new locations to appear at the top of the hierachy (which is actually the far left in the pane) -  locations are not generally contained in other objects. However, you may prefer to have them go inside the current object ("Anywhere"), the current location or the current zone (locations can be flagged as zones; useful for dividing up a large game).
+
+Your game will be automatically saved every few minutes to the "autosaves" folder. You can set how many minutes to wait between saves. The autosave feature is primarily designed to help you recover your game if the software crashes, rather than if you decide you want to revert back to an earlier version. Only ten autosaves are kept. If you do need to recover the latest version, check the timestamp of each file. Setting this to zero turns off autosaves, which is only really useful during development of the software.
+
+# Gameplay
 
 The _Game_ tab allows you to make changes that affect game play.
 
