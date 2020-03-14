@@ -9,6 +9,7 @@ The _Meta-Data_ tab is for the title, author, etc.
 
 There is also a tickbox to show advanced options.
 
+
 # Editor
 
 Only visible if "Advanced options" is selected.
@@ -18,6 +19,7 @@ The first tickbox determines whether the exits tab lists all objects, or only lo
 Usually you will want new locations to appear at the top of the hierachy (which is actually the far left in the pane) -  locations are not generally contained in other objects. However, you may prefer to have them go inside the current object ("Anywhere"), the current location or the current zone (locations can be flagged as zones; useful for dividing up a large game).
 
 Your game will be automatically saved every few minutes to the "autosaves" folder. You can set how many minutes to wait between saves. The autosave feature is primarily designed to help you recover your game if the software crashes, rather than if you decide you want to revert back to an earlier version. Only ten autosaves are kept. If you do need to recover the latest version, check the timestamp of each file. Setting this to zero turns off autosaves, which is only really useful during development of the software.
+
 
 # Gameplay
 
@@ -57,6 +59,11 @@ At the bottom you can set the text style just as you can with the main pane.
 
 # Notes
 
-When the game is exported to JavaScript, this will result in a second file, "settings.js", being generated.
+When the game is exported to JavaScript, the values set here will be exported to two files, "settings.js" and "style.css", being generated.
 
-Currently no settings are imported from a Quest 5 game. The only ones that might be useful are "title" and "author", and we might want to grab "author" from a .ini file or something, so this will probably not change.
+Currently only limited settings are imported from a Quest 5 game. The only ones that might be useful are "title" and "author".
+
+
+# Settings for new games
+
+You can set up your own defaults for games by saving a game as "blank.aslx". When you create a new game, this will be loaded.
