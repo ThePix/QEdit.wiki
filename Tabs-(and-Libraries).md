@@ -1,6 +1,6 @@
-To potentially allow authors to create libraries for other users, the tab definitions are (partly) in JSON files. Potentially any number can be added.
+To potentially allow authors to create libraries for other users (and support other languages), the tab definitions are  in JSON files. Potentially any number can be added; just drop a file into the "tabs" folder, and Quest 6 will find it.
 
-The file must be in the same SRC directory, and have a .json extension.
+The file must have a .json extension.
 
 ### JSON
 
@@ -17,7 +17,7 @@ I suggest always validating your JSON [here](https://jsonlint.com/), as it will 
 
 QEdit will expect a list containing dictionaries. Each dictionary should define one tab or one control on an existing tab. For new tabs, it should contain these values:
 
-- action: Set to "tab".
+- action: Set to "tab" to create a new tab, or "extend" to add to an existing tab.
 - tabName: Name of the tab.
 - displayIf: Optional; if present the tab will only be displayed if this is true (use "o" to stand in for the object).
 - tabControls: List of controls to add.
@@ -34,29 +34,26 @@ tooltip|string|y|Text that appears if the user hovers over the control, giving i
 displayIf|string|y|The control will only display if this string evaluates to true for this object; use "o" as a stand-in for the object.
 options|string array|y|The options available for a select control.
 
-For a new control on an existing tab:
-
-- action: Set to "extend".
-- tabName: Name of the tab.
-- ... all the values for a control above.
 
 
 ### Control types
 
 The type can be:
 
-- select: A dropdown list, using the options attribute to populate it.
-- objects: A dropdown list, using the objects in the game to populate it. 
+- text/string: A short string - like a name.
+- longtext/longstring: A longer string (but still one line).
+- int: A number (you can add "min" and "max" entries to limit the range)
 - flag: A checkbox.
+- select: A dropdown list, using the options attribute to populate it.
+- selectpronouns: A dropdown list, using lang.pronouns to populate it.
+- objects: A dropdown list, using the objects in the game to populate it. 
+- otherobjects: A dropdown list, using the objects in the game to populate it, but excluding this one. 
 - todolist: Used only for conversion notes; the only interaction is to delete the whole list.
 - textarea: A large area for long text.
 - title: A title (no interaction, just displayed).
 - scriptstring: User can choose to set this to either a long string (like textarea) or a script.
 - stringlist: A list of strings.
-- text/string: A short string - like a name.
-- longtext/longstring: A longer string (but still one line).
 - readonly: A string the author cannot change.
-- int: A number
 
 
 ### Example
