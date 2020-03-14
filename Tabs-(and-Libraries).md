@@ -33,6 +33,8 @@ display|string|n|How the attribute control is named for users.
 tooltip|string|y|Text that appears if the user hovers over the control, giving information about what it is.
 displayIf|string|y|The control will only display if this string evaluates to true for this object; use "o" as a stand-in for the object.
 options|string array|y|The options available for a select control.
+min|integer|y|The minimum for an int control.
+max|integer|y|The maximum for an int control.
 
 
 
