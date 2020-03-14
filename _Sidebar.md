@@ -17,6 +17,7 @@
 
 [Design decisions](Design-decisions)
 
+[Language support](Language-support)
 
 **For Developers**
 
