@@ -17,7 +17,9 @@ Your new game already has a room, the lounge, and an object, the player, as well
 
 Chances are that your game does not start in the lounge, so firstly, we will rename this object. We will call it "parlour". You will see that the location's name changes in the title and hierarchy as you type.
 
-_You will find you can only use letters, numbers and underscores for name. I suggest using lower case letters and substituting spaces for underscores; use a capitial at the start of a proper noun._
+_You will find you can only use letters, numbers and underscores for name. I suggest using lower case letters and substituting spaces for underscores; use a capital at the start of a proper noun. 
+
+_Names must be unique. Quest 6 updates even as you edit the name - you can see the name of the object change in the hierarchy and the title as you type. The downside is that you can get stuck when renaming if there is another object with the edited name (say there is already a "_new_room", and you create "_new_room0"; you will find you cannot just delete the "0" as that would leave you with two rooms with the same name). The solution is to edit the start of the name (perhaps temporarily). For this reason, new items and locations have names starting with an underscore._
 
 We also need a description. Go to the _Text_, and type a description in the upper box.
 
